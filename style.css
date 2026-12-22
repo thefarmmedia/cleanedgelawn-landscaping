@@ -122,3 +122,22 @@ h2{margin-bottom:26px}#area{padding:24px}fieldset{grid-template-columns:1fr;gap:
 .card{display:flex;flex-direction:column}
 .inside{flex:1}
 .card strong{margin-top:auto}
+[hidden]{display:none!important}
+figure{margin:0;min-width:0}
+.region{width:100%;height:auto;border:1px solid #dbe4eb;border-radius:18px;background:#f0f5f8}
+.region text{font:750 18px Inter,Arial,sans-serif;paint-order:stroke;stroke:white;stroke-width:4px;fill:var(--navy)}
+.region a:hover text,.region a:focus text{fill:var(--blue)}
+.region a:hover circle,.region a:focus circle{fill:#71b503}
+figcaption{font-size:12px;color:#475d71;margin-top:10px}
+.towns label{display:block;max-width:560px;margin:auto;font-weight:700}
+.towns #find{padding:16px}
+.towns p{text-align:center}
+.state,.near{margin:42px 0 15px}
+.state .extras,.near+.extras{margin-top:10px}
+.state .extras a{background:white;padding:16px 20px;border-radius:10px;font-size:18px}
+.state small{font-weight:500;margin-top:2px}
+.county{color:#0567b2;font-weight:700}
+.citynote>div+div{background:white;padding:32px;border-radius:16px}
+.city h1,.citynote h2,.hub h1{overflow-wrap:anywhere}
+.city>div,.citynote>div,.hub>div{min-width:0}
+@media(max-width:600px){.city h1{font-size:clamp(32px,9vw,44px)}.citynote h2{font-size:30px}.state .extras{gap:10px}.citynote>div+div{padding:22px}}

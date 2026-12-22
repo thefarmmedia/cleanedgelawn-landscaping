@@ -1,0 +1,332 @@
+[
+  {
+    "name": "Paducah",
+    "state": "KY",
+    "county": "McCracken",
+    "focus": "lawn",
+    "heading": "From Lower Town to the West End",
+    "copy": "For a narrow side yard or a backyard reached from an alley, include the gate width and where we can park. Tell us if you want the strip between the sidewalk and street edged too.",
+    "x": 333.4,
+    "y": 267.1
+  },
+  {
+    "name": "Murray",
+    "state": "KY",
+    "county": "Calloway",
+    "focus": "seasonal-cleanups",
+    "heading": "Getting a rental ready near Murray State",
+    "copy": "If you\u2019re between tenants, send the move-in date and photos of the front walk and backyard. Ask for a single estimate covering a cut, bed cleanup and a driveway wash.",
+    "x": 422.9,
+    "y": 424.8
+  },
+  {
+    "name": "Mayfield",
+    "state": "KY",
+    "county": "Graves",
+    "focus": "landscape",
+    "heading": "Refreshing a front yard in Graves County",
+    "copy": "Start with a photo from the street. Mark the shrubs you want to keep and any beds that need a new edge. We can price the initial cleanup separately from mowing.",
+    "x": 333.2,
+    "y": 382.5
+  },
+  {
+    "name": "Princeton",
+    "state": "KY",
+    "county": "Caldwell",
+    "focus": "mulch-rock",
+    "heading": "Planning a bed refresh in Caldwell County",
+    "copy": "For properties off US 62, include the nearest crossroad and a photo of the delivery entrance. Measure the length and width of each bed so we can discuss mulch or stone quantities.",
+    "x": 543.5,
+    "y": 254.7
+  },
+  {
+    "name": "Metropolis",
+    "state": "IL",
+    "county": "Massac",
+    "focus": "wash",
+    "heading": "Cleaning a driveway across the Ohio River",
+    "copy": "Send a photo from the street showing the entire driveway, including the apron and sidewalk. Mention the surface material and the location of your outdoor water supply.",
+    "x": 315.6,
+    "y": 237.6
+  },
+  {
+    "name": "Hendron",
+    "state": "KY",
+    "county": "McCracken",
+    "focus": "shrub-trimming",
+    "heading": "Opening up a crowded entrance",
+    "copy": "For homes along the south side of Paducah, show us how far the shrubs extend over the front walk. A side view helps us see what to trim back without losing the shape of the hedge.",
+    "x": 333.7,
+    "y": 279.5
+  },
+  {
+    "name": "Benton",
+    "state": "KY",
+    "county": "Marshall",
+    "focus": "lawn",
+    "heading": "Mowing in and around Benton",
+    "copy": "For a Marshall County property with both a house lot and open grass, tell us where regular mowing should end. Include fenced areas and any ditch lines in the request.",
+    "x": 412.0,
+    "y": 344.2
+  },
+  {
+    "name": "Massac",
+    "state": "KY",
+    "county": "McCracken",
+    "focus": "aeration",
+    "heading": "Repairing worn patches west of Paducah",
+    "copy": "If bare tracks run from your patio to the gate, send a close-up and a wider shot of the yard. Tell us whether the soil stays damp and how much afternoon sun reaches the area.",
+    "x": 321.8,
+    "y": 280.1
+  },
+  {
+    "name": "Charleston",
+    "state": "MO",
+    "county": "Mississippi",
+    "focus": "lawn",
+    "heading": "Scheduling a Missouri property visit",
+    "copy": "For a property in Mississippi County, send the full street address and your preferred mowing interval. Include the width of any access gates so we can plan equipment before crossing the river.",
+    "x": 142.1,
+    "y": 320.0
+  },
+  {
+    "name": "Reidland",
+    "state": "KY",
+    "county": "McCracken",
+    "focus": "wash",
+    "heading": "Pairing the driveway with the backyard patio",
+    "copy": "For a home off US 62 or US 68, include photos of both surfaces. Let us know if we\u2019ll need to go through a fence to reach the patio or move around a pool enclosure.",
+    "x": 366.0,
+    "y": 288.7
+  },
+  {
+    "name": "Farley",
+    "state": "KY",
+    "county": "McCracken",
+    "focus": "landscape",
+    "heading": "Defining small beds and borders",
+    "copy": "If you\u2019re near the south end of Paducah, start with the bed that needs the most work. A photo showing the nearest sidewalk helps us estimate edging, cleanup and fresh mulch together.",
+    "x": 352.9,
+    "y": 277.6
+  },
+  {
+    "name": "Anna",
+    "state": "IL",
+    "county": "Union",
+    "focus": "seasonal-cleanups",
+    "heading": "Leaf pickup in Union County",
+    "copy": "Tell us whether leaves are still spread across the lawn or already gathered in piles. Include the driveway entrance and any areas behind a fence so we can confirm access for an Anna visit.",
+    "x": 168.6,
+    "y": 132.3
+  },
+  {
+    "name": "Marion",
+    "state": "KY",
+    "county": "Crittenden",
+    "focus": "lawn",
+    "heading": "Scheduling in Marion, Kentucky",
+    "copy": "Use your Crittenden County address to distinguish your property from Marion, Illinois. For a longer driveway, include a landmark or gate description and where you want trimming to stop.",
+    "x": 489.7,
+    "y": 176.9
+  },
+  {
+    "name": "Eddyville",
+    "state": "KY",
+    "county": "Lyon",
+    "focus": "wash",
+    "heading": "Getting a Lake Barkley property ready",
+    "copy": "If the property sits empty between visits, tell us when you\u2019ll be back and whether water is turned on. Include photos of the patio, steps and paths you want cleaned.",
+    "x": 490.4,
+    "y": 265.4
+  },
+  {
+    "name": "Fulton",
+    "state": "KY",
+    "county": "Fulton",
+    "focus": "snow-removal",
+    "heading": "Planning ahead for winter in the Twin Cities",
+    "copy": "Include the Kentucky street address and whether you need a driveway, sidewalk or storefront entrance cleared. Call before a storm to check route availability and discuss access.",
+    "x": 267.4,
+    "y": 459.4
+  },
+  {
+    "name": "Calvert City",
+    "state": "KY",
+    "county": "Marshall",
+    "focus": "hardscaping",
+    "heading": "Adding a garden path in Calvert City",
+    "copy": "For a walkway between the house and a detached garage, send a rough length and preferred width. A picture showing the grade and existing edges helps us discuss paver options.",
+    "x": 412.0,
+    "y": 281.5
+  },
+  {
+    "name": "Vienna",
+    "state": "IL",
+    "county": "Johnson",
+    "focus": "shrub-trimming",
+    "heading": "Clearing sightlines at a Johnson County drive",
+    "copy": "For shrubs crowding a driveway, photograph the view from the entrance and from the house. Note any branches that block the mailbox, gate or walking path.",
+    "x": 266.0,
+    "y": 148.5
+  },
+  {
+    "name": "South Fulton",
+    "state": "TN",
+    "county": "Obion",
+    "focus": "lawn",
+    "heading": "Mowing on the Tennessee side of town",
+    "copy": "Include Tennessee in the address when requesting a quote near the Kentucky line. Let us know if you have more than one lot and which boundaries need trimming.",
+    "x": 267.0,
+    "y": 466.8
+  },
+  {
+    "name": "Jonesboro",
+    "state": "IL",
+    "county": "Union",
+    "focus": "landscape",
+    "heading": "Reclaiming overgrown beds near Anna",
+    "copy": "Before a Union County visit, send a picture of each planting area and point out the perennials you want to save. We can separate the cost of clearing beds from adding mulch.",
+    "x": 160.9,
+    "y": 135.8
+  },
+  {
+    "name": "Ledbetter",
+    "state": "KY",
+    "county": "Livingston",
+    "focus": "mulch-rock",
+    "heading": "Refreshing beds east of the Tennessee River",
+    "copy": "If your entrance is off US 60, tell us where material can be unloaded. Include any existing landscape fabric, stone or edging that needs to stay in place.",
+    "x": 374.7,
+    "y": 274.9
+  },
+  {
+    "name": "Carrier Mills",
+    "state": "IL",
+    "county": "Saline",
+    "focus": "aeration",
+    "heading": "Filling thin spots in Saline County",
+    "copy": "For a lawn that grows unevenly, send photos of both the healthiest and thinnest sections. Include any recent seeding and whether you can water the area after a visit.",
+    "x": 337.4,
+    "y": 53.7
+  },
+  {
+    "name": "Cairo",
+    "state": "IL",
+    "county": "Alexander",
+    "focus": "wash",
+    "heading": "Cleaning entry walks in Alexander County",
+    "copy": "For a corner property, specify which street fronts the entrance. Send the approximate length of sidewalk on each side and a close-up of any older or cracked concrete.",
+    "x": 184.4,
+    "y": 289.5
+  },
+  {
+    "name": "Clinton",
+    "state": "KY",
+    "county": "Hickman",
+    "focus": "fertilization",
+    "heading": "Planning lawn treatments in Hickman County",
+    "copy": "Tell us which weeds keep returning and what you\u2019ve already tried. A clear photo of the leaves and one of the wider lawn help us discuss a treatment plan.",
+    "x": 236.5,
+    "y": 406.9
+  },
+  {
+    "name": "Goreville",
+    "state": "IL",
+    "county": "Johnson",
+    "focus": "seasonal-cleanups",
+    "heading": "Preparing a yard near the Lake of Egypt",
+    "copy": "If the property has a wooded edge, show us the line between the lawn and the trees. Specify whether you want leaves removed from the drive, beds or the whole lot.",
+    "x": 247.0,
+    "y": 97.8
+  },
+  {
+    "name": "Cape Girardeau",
+    "state": "MO",
+    "county": "Cape Girardeau",
+    "focus": "landscape",
+    "heading": "Booking a Cape Girardeau project",
+    "copy": "Cape Girardeau is beyond our regular 45-mile radius. Send your Missouri address, a few photos and a flexible date range. We\u2019ll check travel and availability before confirming a visit.",
+    "x": 79.7,
+    "y": 184.2
+  },
+  {
+    "name": "Lone Oak",
+    "state": "KY",
+    "county": "McCracken",
+    "focus": "lawn",
+    "heading": "A tidy cut along the Lone Oak Road corridor",
+    "copy": "Include the grass along the front walk, driveway and fence when describing your yard. If the back gate opens onto a slope, send a side photo so we can plan access.",
+    "x": 327.5,
+    "y": 279.2
+  },
+  {
+    "name": "West Paducah",
+    "state": "KY",
+    "county": "McCracken",
+    "focus": "lawn",
+    "heading": "Maintaining a larger lot near US 60",
+    "copy": "For property near Barkley Regional Airport, distinguish the lawn around the house from any open acreage. A marked-up photo is a simple way to show the boundary.",
+    "x": 305.4,
+    "y": 263.0
+  },
+  {
+    "name": "Grand Rivers",
+    "state": "KY",
+    "county": "Livingston",
+    "focus": "wash",
+    "heading": "Preparing a place between the lakes",
+    "copy": "If you\u2019re opening up a seasonal property between Kentucky Lake and Lake Barkley, list the outdoor areas you want washed before arriving. Include water access and any locked gates.",
+    "x": 447.2,
+    "y": 289.9
+  },
+  {
+    "name": "Gilbertsville",
+    "state": "KY",
+    "county": "Marshall",
+    "focus": "seasonal-cleanups",
+    "heading": "A seasonal reset near Kentucky Dam",
+    "copy": "For a home near Kentucky Lake, include your arrival date and whether the drive needs to be clear for a boat trailer. Photos help us identify branches and leaves around parking areas.",
+    "x": 425.8,
+    "y": 281.8
+  },
+  {
+    "name": "Kuttawa",
+    "state": "KY",
+    "county": "Lyon",
+    "focus": "hardscaping",
+    "heading": "Improving the walk to a lake home",
+    "copy": "For a path near Lake Barkley, show us both ends of the proposed route and any steps along the way. Include the width needed for moving coolers or garden equipment.",
+    "x": 479.9,
+    "y": 271.2
+  },
+  {
+    "name": "La Center",
+    "state": "KY",
+    "county": "Ballard",
+    "focus": "lawn",
+    "heading": "Setting a mowing boundary in Ballard County",
+    "copy": "If your yard adjoins a field, tell us whether to stop at the fence, tree line or an existing cut line. Include the roadside strip and any separate lots.",
+    "x": 241.7,
+    "y": 265.8
+  },
+  {
+    "name": "Brookport",
+    "state": "IL",
+    "county": "Massac",
+    "focus": "wash",
+    "heading": "Planning a wash just across the bridge",
+    "copy": "Send the Illinois address and tell us whether parking is available beside the house. Include a picture of the approach to the rear patio if the side yard is narrow.",
+    "x": 337.9,
+    "y": 248.1
+  },
+  {
+    "name": "Smithland",
+    "state": "KY",
+    "county": "Livingston",
+    "focus": "shrub-trimming",
+    "heading": "Trimming a property in Livingston County",
+    "copy": "For homes near the river junction, identify any shrubs you want kept tall for privacy. Mark the windows or walkways that need clearance in a separate photo.",
+    "x": 399.9,
+    "y": 243.7
+  }
+]

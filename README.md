@@ -15,3 +15,7 @@ Commit the regenerated HTML alongside the source changes. Styles and browser beh
 
 The logo was provided by Clean Edge. The yard and service illustrations are generated, illustrative photos. Replace assets/yard.webp, lawn.webp, landscape.webp and wash.webp with actual photography when available. Font and icon licenses accompany the assets.
 
+
+## Service areas
+
+Edit areas.json and run node build.cjs to regenerate the directory and individual pages. City coordinates are projected to the coverage.svg viewBox, centered at x=340 and y=264 at five units per mile. Cape Girardeau is listed separately by request. The map uses county boundaries from the Plotly US Census county GeoJSON and town locations from https://simplemaps.com/data/us-cities.

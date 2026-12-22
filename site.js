@@ -53,3 +53,18 @@ review.querySelector('button').onclick=async e=>{
   try{await navigator.clipboard.writeText(message.value);e.target.textContent='Copied!'}
   catch{message.select();e.target.textContent='Select and copy'}
 }
+const findTown=document.querySelector('#find')
+if(findTown)findTown.oninput=()=>{
+  const term=findTown.value.toLowerCase().replaceAll(',','').trim()
+  let matches=0
+  document.querySelectorAll('.state').forEach(group=>{
+    let count=0
+    group.querySelectorAll('[data-terms]').forEach(link=>{
+      link.hidden=!link.dataset.terms.toLowerCase().includes(term)
+      if(!link.hidden)count++
+    })
+    matches+=count
+    group.hidden=!count
+  })
+  document.querySelector('#matches').textContent=!term?'':matches?matches+' matching '+(matches===1?'community':'communities'):'No matching towns. Call or text us to check your address.'
+}
