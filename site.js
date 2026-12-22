@@ -1,19 +1,38 @@
-const menu=document.querySelector('.menu'),dropdown=document.querySelector('.dropdown button'),list=document.querySelector('#list'),nav=document.querySelector('nav')
-function toggle(button,open){
-  button.setAttribute('aria-expanded',String(open))
-  if(button===menu)nav.classList.toggle('open',open)
-  else list.hidden=!open
+const menu=document.querySelector('.menu'),nav=document.querySelector('nav')
+const triggers=[...nav.querySelectorAll('.dropdown button')]
+const panel=button=>document.getElementById(button.getAttribute('aria-controls'))
+function showDropdown(active){
+  for(const button of triggers){
+    button.setAttribute('aria-expanded',String(button===active))
+    panel(button).hidden=button!==active
+  }
+  if(active){panel(active).scrollTop=0;if(nav.classList.contains("open"))nav.scrollTop=0}
 }
-menu.onclick=()=>toggle(menu,!nav.classList.contains('open'))
-dropdown.onclick=()=>toggle(dropdown,list.hidden)
+function showNav(open){
+  showDropdown(null)
+  menu.setAttribute('aria-expanded',String(open))
+  nav.classList.toggle('open',open)
+  if(open)nav.scrollTop=0
+}
+menu.onclick=()=>showNav(!nav.classList.contains('open'))
+for(const button of triggers)button.onclick=()=>showDropdown(panel(button).hidden?button:null)
 document.addEventListener('click',e=>{
-  if(!e.target.closest('.dropdown')||e.target.closest('a'))toggle(dropdown,false)
-  if(!e.target.closest('nav,.menu')||e.target.closest('a'))toggle(menu,false)
+  if(e.target.closest('a')||!e.target.closest('nav,.menu'))showNav(false)
+})
+let usingKeys=false
+document.addEventListener('pointerdown',()=>{usingKeys=false})
+document.addEventListener('focusin',e=>{
+  if(!usingKeys)return
+  if(!e.target.closest('nav,.menu'))showNav(false)
+  else if(!e.target.closest('.dropdown'))showDropdown(null)
+  else if(triggers.some(b=>!panel(b).hidden&&!b.parentElement.contains(e.target)))showDropdown(null)
 })
 document.addEventListener('keydown',e=>{
+  usingKeys=true
   if(e.key!=='Escape')return
-  if(!list.hidden){toggle(dropdown,false);dropdown.focus()}
-  else if(nav.classList.contains('open')){toggle(menu,false);menu.focus()}
+  const active=triggers.find(b=>!panel(b).hidden)
+  if(active){showDropdown(null);active.focus()}
+  else if(nav.classList.contains('open')){showNav(false);menu.focus()}
 })
 const locate=document.querySelector('.locate')
 if(locate)locate.onclick=()=>{
@@ -68,3 +87,4 @@ if(findTown)findTown.oninput=()=>{
   })
   document.querySelector('#matches').textContent=!term?'':matches?matches+' matching '+(matches===1?'community':'communities'):'No matching towns. Call or text us to check your address.'
 }
+

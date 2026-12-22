@@ -33,10 +33,20 @@ const estimate=`<section id="estimate" class="pad"><div class="wrap split"><div>
 
 const quote=(label='Free Estimate',service='')=>'<a class="btn quote" data-service="'+service+'" href="#estimate">'+label+arrow+'</a>'
 const links=services.map(([id,name])=>'<a href="'+id+'.html">'+name+'</a>').join('')
+const areas=require('./areas.json')
+const names={KY:'Kentucky',IL:'Illinois',MO:'Missouri',TN:'Tennessee'}
+const place=c=>c.name+', '+c.state
+const slug=c=>place(c).toLowerCase().replaceAll(',','').replaceAll(' ','-')
+const url=c=>'service-areas/'+slug(c)+'.html'
+
+const cityGroup=state=>`<div class="group-${state}"><strong>${names[state]}</strong><div>${areas.filter(c=>c.state===state).sort((a,b)=>a.name.localeCompare(b.name)).map(c=>`<a href="${url(c)}">${c.name}</a>`).join('')}</div></div>`
+const areaMenu=`<div class="dropdown area-menu"><button aria-controls="area-list" aria-expanded="false">Service Areas ${icon('chevron-down')}</button>
+<div id="area-list" hidden><a class="all-areas" href="service-areas/index.html">All Service Areas ${arrow}</a>
+<div class="city-groups">${cityGroup('KY')}${cityGroup('IL')}<div>${cityGroup('MO')}${cityGroup('TN')}</div></div></div></div>`
 const header=home=>`<header><div class="wrap bar">${logo}
 <nav id="nav" aria-label="Main"><a ${home?'aria-current="page"':''} href="index.html">Home</a>
 <div class="dropdown"><button aria-controls="list" aria-expanded="false">Services ${icon('chevron-down')}</button><div id="list" hidden><a href="index.html#services">All Services</a>${links}</div></div>
-<a href="service-areas/index.html">Service Areas</a><a href="index.html#about">About Us</a><a href="index.html#faq">FAQ</a></nav>
+${areaMenu}<a href="index.html#about">About Us</a><a href="index.html#faq">FAQ</a></nav>
 <div class="actions">${call}${quote()}</div><button class="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav">${icon('menu')}${icon('x')}</button></div></header>`
 const hero=`<section class="hero"><div class="wrap"><div class="location">${pin} Paducah, Kentucky</div>
 <h1>Sharp Lawns.<br><em>Clean Edges.</em></h1>
@@ -63,18 +73,13 @@ const page=`<!doctype html>
 <script type="application/ld+json">${JSON.stringify(schema)}</script></head>
 <body>${header(file==='index')}<main>${content}${estimate}</main>${footer}</body></html>`.replace(/<!-- @license[^>]*-->/g,'')
 const local=page.replace('name="town"', 'name="town" value="'+(city?city.name+', '+city.state:'')+'"')
-fs.writeFileSync(file+'.html',file.startsWith('service-areas/')?local.replace(/(href|src)="(?!#|tel:|sms:|https?:)/g,'$1="../').replace('href="../service-areas/index.html">Service Areas','aria-current="true" href="../service-areas/index.html">Service Areas'):local)
+fs.writeFileSync(file+'.html',file.startsWith('service-areas/')?local.replace(/(href|src)="(?!#|tel:|sms:|https?:)/g,'$1="../').replace('aria-controls="area-list"','aria-current="true" aria-controls="area-list"'):local)
 }
 write('index','Lawn Care & Landscaping in Paducah, KY','Call Clean Edge at 270-366-4080 for lawn care, landscaping and power washing in Paducah, Kentucky.',hero+cards+about+faq)
 for(const [id,name,ic,desc,headline,intro,items] of services)write(id,name+' in Paducah, KY',desc+' Call Clean Edge in Paducah, Kentucky at 270-366-4080.',`<section class="wrap split pad detail"><div><a class="back" href="index.html#services">← All Services</a><h1>${name} in Paducah, KY</h1><p>${intro}</p>${quote('Get a Free Estimate',options[services.findIndex(a=>a[0]===id)])}</div>${extras.some(a=>a[0]===id)?`<div class="symbol">${icon(ic)}</div>`:`<img src="assets/${id}.webp" alt="">`}</section><section class="tint"><div class="wrap pad"><h2>${headline}</h2><div class="grid">${items.map(([t,p])=>`<div><h3>${t}</h3><p>${p}</p></div>`).join('')}</div></div></section>`)
 
 
 
-const areas=require('./areas.json')
-const names={KY:'Kentucky',IL:'Illinois',MO:'Missouri',TN:'Tennessee'}
-const place=c=>c.name+', '+c.state
-const slug=c=>place(c).toLowerCase().replaceAll(',','').replaceAll(' ','-')
-const url=c=>'service-areas/'+slug(c)+'.html'
 const areaLink=c=>`<a href="${url(c)}">${place(c)} ${arrow}</a>`
 const directory='service-areas/index.html'
 const mapLabels={'Cape Girardeau':[0,27],'Paducah':[22,-10],'Anna':[0,-12],'Murray':[0,27],'Princeton':[0,-14],'Mayfield':[0,26],'Metropolis':[-11,-3],'Benton':[14,6],'Charleston':[0,27],'Marion':[0,-14],'Fulton':[-14,6],'Vienna':[11,6]}

@@ -141,3 +141,22 @@ figcaption{font-size:12px;color:#475d71;margin-top:10px}
 .city h1,.citynote h2,.hub h1{overflow-wrap:anywhere}
 .city>div,.citynote>div,.hub>div{min-width:0}
 @media(max-width:600px){.city h1{font-size:clamp(32px,9vw,44px)}.citynote h2{font-size:30px}.state .extras{gap:10px}.citynote>div+div{padding:22px}}
+
+/* Service area navigation */
+.dropdown button svg{transition:transform .18s}
+.dropdown button[aria-expanded=true] svg{transform:rotate(180deg)}
+#area-list{position:absolute;top:calc(100% + 18px);left:50%;transform:translateX(-50%);width:740px;max-height:calc(100dvh - 115px);overflow:auto;overscroll-behavior:contain;padding:16px 20px 20px;background:white;border-radius:14px;box-shadow:0 14px 46px #00163233}
+.all-areas{display:flex;align-items:center;gap:10px;color:var(--blue);padding:0 8px 12px;border-bottom:1px solid var(--line)}
+.city-groups{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px}
+.city-groups strong{display:block;margin:16px 8px 6px;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:var(--blue)}
+.city-groups a{display:block;padding:6px 8px;font-size:14px;border-radius:6px;font-weight:600;break-inside:avoid}
+.city-groups a:is(:hover,:focus-visible){background:#eef7fc}
+.group-KY>div{columns:2;column-gap:8px}
+@media(max-width:1050px){
+#area-list{position:static;transform:none;width:100%;max-height:none;box-shadow:none;padding:0 0 12px}
+.city-groups{display:block}
+.city-groups>div>div:not(.group-MO,.group-TN),.group-MO>div{columns:2;column-gap:8px}
+.city-groups a{padding:11px 6px;font-size:15px}
+.all-areas{padding:10px 6px}
+}
+@media(max-width:365px){.city-groups a{font-size:14px;padding-inline:2px}}
