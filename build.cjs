@@ -1,5 +1,6 @@
 const fs=require('fs')
-const icon=name=>fs.readFileSync('node_modules/lucide-static/icons/'+name+'.svg','utf8').split('<svg')[1].replace(/^/,'<svg aria-hidden="true" ').trim()
+const icons=require('./icons.json')
+const icon=name=>icons[name]
 const arrow=icon('arrow-right'),phone=icon('phone'),pin=icon('map-pin')
 const number='(270) 366-4080',tel='tel:+12703664080'
 const services=[

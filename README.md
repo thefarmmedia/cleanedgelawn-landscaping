@@ -6,11 +6,12 @@ The estimate form creates a draft on the visitor’s device. It does not collect
 
 ## Updating the site
 
-Edit build.cjs for shared content and service pages. From the repository root, run these commands with Node.js installed.
+Edit build.cjs for shared content and service pages. From the repository root, run this command with Node.js installed.
 
-    npm install --no-save --package-lock=false lucide-static@1.95.0
+
     node build.cjs
 
 Commit the regenerated HTML alongside the source changes. Styles and browser behavior are in style.css and site.js.
 
 The logo was provided by Clean Edge. The yard and service illustrations are generated, illustrative photos. Replace assets/yard.webp, lawn.webp, landscape.webp and wash.webp with actual photography when available. Font and icon licenses accompany the assets.
+
